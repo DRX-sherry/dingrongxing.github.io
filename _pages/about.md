@@ -172,7 +172,9 @@ Yi-Han Xu✉, **Rong-Xing Ding**, Xiao-Ren Xu, Ding Zhou, Wen Zhou
 
 - IEEE Geoscience and Remote Sensing Letters (GRSL)
 - IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)
+- IEEE Transactions on Information Forensics & Security (TIFS)
 
 **Conference Reviewer:**
 
-- International Conference on Machine Learning (ICML 2026)
+- International Conference on Machine Learning (ICML 2026/2027)
+- IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR 2027)
